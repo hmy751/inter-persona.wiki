@@ -1,6 +1,5 @@
-# Flow Chart
 
-## 유저 정보 입력
+# 유저 정보 입력
 
 ```mermaid
 flowchart LR
@@ -10,7 +9,7 @@ flowchart LR
     C --> End((인터뷰어 조회))
 ```
 
-## 인터뷰어 조회
+# 인터뷰어 조회
 
 ```mermaid
 flowchart LR
@@ -20,9 +19,9 @@ flowchart LR
     C --> D((인터뷰))
 ```
 
-## 인터뷰
+# 인터뷰
 
-### 인터뷰 전체
+## 인터뷰 전체
 
 ```mermaid
 flowchart LR
@@ -37,7 +36,7 @@ flowchart LR
     H --> |yes| J[결과 페이지 버튼] --> End((결과 조회))
 ```
 
-### 사용자 응답
+## 사용자 응답
 
 ```mermaid
 flowchart LR
@@ -53,7 +52,7 @@ flowchart LR
     H --> End((사용자 응답 표시))
 ```
 
-### 사용자 응답 - 녹음
+## 사용자 응답 - 녹음
 
 ```mermaid
 flowchart LR
@@ -65,7 +64,7 @@ flowchart LR
     E --> H[녹음된 음성 파일, WAV 생성] --> End((음성 파일 전달))
 ```
 
-### 인터뷰어 응답
+## 인터뷰어 응답
 
 ```mermaid
 flowchart LR
@@ -76,7 +75,7 @@ flowchart LR
     C--> |취소| D((사용자 응답으로 복귀))
 ```
 
-## 인터뷰 결과
+# 인터뷰 결과
 
 ```mermaid
 flowchart LR
